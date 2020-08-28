@@ -43,5 +43,24 @@ BaseComponent baseComponent = new BuilderMessage("Hello world")
                               .build();
                               
 #player.spigot().sendMessage(baseComponent);     
-```                 
+```        
+
+#get a BaseComponent using a configuration
+For this, you can do
+
+ ```
+ConfigurationSection section = #configuration.getConfigurationSection("message");
+BaseComponent baseComponent = BuilderMessage.buildByConfig(section);
+```    
+The configuration should be like this
+ ```
+message:
+   text: "hello world"
+   color: COLOR_RED
+   actiontype: COMMAND
+   value: "help"
+   hover: 
+      - "hello"
+```    
+        
 enjoy!
