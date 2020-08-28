@@ -45,7 +45,7 @@ BaseComponent baseComponent = new BuilderMessage("Hello world")
 #player.spigot().sendMessage(baseComponent);     
 ```        
 
-##get a BaseComponent using a configuration
+## get a BaseComponent using a configuration
 For this, you can do
 
  ```
