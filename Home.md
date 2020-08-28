@@ -45,7 +45,7 @@ BaseComponent baseComponent = new BuilderMessage("Hello world")
 #player.spigot().sendMessage(baseComponent);     
 ```        
 
-#get a BaseComponent using a configuration
+##get a BaseComponent using a configuration
 For this, you can do
 
  ```
@@ -56,10 +56,10 @@ The configuration should be like this
  ```
 message:
    text: "hello world"
-   color: COLOR_RED
-   actiontype: COMMAND
-   value: "help"
-   hover: 
+   color: COLOR_RED #optional
+   actiontype: COMMAND #optional
+   value: "help" #optional
+   hover: #optional
       - "hello"
 ```    
         
